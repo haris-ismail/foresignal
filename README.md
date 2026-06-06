@@ -1,5 +1,11 @@
 # Foresignal
 
+For Demo view this video..
+
+https://github.com/user-attachments/assets/0924dff8-0635-4741-8dbb-f6bd41502c73
+
+
+
 > **Detect buying intent in public community conversations — *before* the prospect ever visits your website.**
 
 Foresignal is an **AI intent-recognition platform** for B2B revenue teams. It listens to public community conversations (HackerNews, GitHub issues, Reddit), uses LLM agents to recognize *buying intent*, scores each conversation with an explainable model, drafts a guarded, non-salesy outreach message, routes it to a human for approval, and attributes any resulting meeting or deal back to the original post.
