@@ -1,0 +1,251 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #0F766E;
+  --color-primary-dark: #115E59;
+  --color-primary-light: #2DD4BF;
+  --color-accent: #E4572E;
+  --color-accent-light: #F4A261;
+  --color-success: #15803D;
+  --color-warning: #B45309;
+  --color-danger: #BE123C;
+  --color-bg: #F7F3EA;
+  --color-sidebar: #111413;
+  --color-sidebar-hover: #242A27;
+  --color-text-primary: #171412;
+  --color-text-secondary: #514A43;
+  --color-text-muted: #7B7167;
+  --color-border: #DED6CA;
+  --color-card: #FFFCF7;
+}
+
+:root {
+  --primary: #0F766E;
+  --primary-dark: #115E59;
+  --primary-light: #2DD4BF;
+  --on-primary: #FFFFFF;
+  --accent: #E4572E;
+  --accent-light: #F4A261;
+  --success: #15803D;
+  --warning: #B45309;
+  --danger: #BE123C;
+  --agent: #7C3AED;
+  --cool: #0284C7;
+  --ink: #171412;
+  --bg: #F7F3EA;
+  --sidebar: #111413;
+  --sidebar-hover: #242A27;
+  --sidebar-muted: #B8B1A8;
+  --text-primary: #171412;
+  --text-secondary: #514A43;
+  --text-muted: #7B7167;
+  --border: #DED6CA;
+  --card: #FFFCF7;
+  --panel: #EFE8DA;
+  --input: #FFFFFF;
+  --elevated: #FFFFFF;
+  --radius: 0.625rem;
+  --shadow-soft: 0 18px 55px rgba(55, 44, 33, 0.10);
+}
+
+.dark {
+  --primary: #0F766E;
+  --primary-dark: #14B8A6;
+  --primary-light: #5EEAD4;
+  --on-primary: #FFFFFF;
+  --accent: #FB7657;
+  --accent-light: #FDBA74;
+  --success: #34D399;
+  --warning: #FBBF24;
+  --danger: #FB7185;
+  --agent: #C4B5FD;
+  --cool: #67E8F9;
+  --ink: #052F2B;
+  --bg: #101412;
+  --sidebar: #0B0F0D;
+  --sidebar-hover: #1A211D;
+  --sidebar-muted: #B8C3BA;
+  --text-primary: #F8F3EA;
+  --text-secondary: #D4CABE;
+  --text-muted: #A79D92;
+  --border: #34413A;
+  --card: #171D1A;
+  --panel: #222B26;
+  --input: #111815;
+  --elevated: #1C2420;
+  --shadow-soft: 0 18px 55px rgba(0, 0, 0, 0.30);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    sans-serif;
+  background-color: var(--bg);
+  color: var(--text-primary);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  line-height: 1.5;
+  letter-spacing: 0;
+}
+
+.font-mono-num {
+  font-family: "JetBrains Mono", "SFMono-Regular", Consolas, monospace;
+}
+
+.heat-gradient {
+  background: linear-gradient(135deg, var(--primary), var(--accent) 58%, var(--warning));
+}
+
+.ember-card {
+  border: 1px solid var(--border);
+  background: var(--card);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-soft);
+}
+
+.coming-soon {
+  border: 1px dashed color-mix(in srgb, var(--primary) 45%, var(--border));
+  background:
+    linear-gradient(135deg, color-mix(in srgb, var(--primary) 9%, transparent), transparent 55%),
+    var(--card);
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--text-muted);
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--text-secondary);
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+  outline: none;
+}
+
+input,
+textarea,
+select {
+  color-scheme: light;
+}
+
+.dark input,
+.dark textarea,
+.dark select {
+  color-scheme: dark;
+}
+
+.dark .bg-white {
+  background-color: var(--input);
+}
+
+.dark .bg-slate-50,
+.dark .bg-slate-50\/50,
+.dark .bg-slate-100 {
+  background-color: var(--panel);
+}
+
+.dark .bg-slate-200,
+.dark .bg-slate-300 {
+  background-color: color-mix(in srgb, var(--border) 75%, transparent);
+}
+
+.dark .bg-slate-700,
+.dark .bg-slate-800 {
+  background-color: var(--elevated);
+}
+
+.dark .border-slate-200,
+.dark .border-slate-300,
+.dark .border-slate-600,
+.dark .border-slate-700 {
+  border-color: var(--border);
+}
+
+.dark .text-slate-900,
+.dark .text-slate-800,
+.dark .text-slate-700,
+.dark .text-slate-600 {
+  color: var(--text-primary);
+}
+
+.dark .text-slate-500,
+.dark .text-slate-400,
+.dark .text-slate-300,
+.dark .text-slate-200 {
+  color: var(--text-secondary);
+}
+
+.dark .hover\:bg-slate-50:hover,
+.dark .hover\:bg-slate-50\/50:hover,
+.dark .hover\:bg-slate-100:hover,
+.dark .hover\:bg-slate-700:hover,
+.dark .hover\:bg-slate-800:hover {
+  background-color: var(--panel);
+}
+
+.dark .hover\:text-slate-900:hover,
+.dark .hover\:text-slate-600:hover,
+.dark .hover\:text-slate-300:hover,
+.dark .hover\:text-slate-200:hover {
+  color: var(--text-primary);
+}
+
+.dark .text-red-600,
+.dark .text-red-700 {
+  color: var(--danger);
+}
+
+.dark .text-emerald-500,
+.dark .text-emerald-600,
+.dark .text-emerald-700 {
+  color: var(--success);
+}
+
+.dark .text-amber-500,
+.dark .text-amber-600,
+.dark .text-amber-700,
+.dark .text-amber-800 {
+  color: var(--warning);
+}
+
+.dark .text-blue-600,
+.dark .text-violet-600 {
+  color: var(--primary-light);
+}
+
+.dark .bg-red-50,
+.dark .bg-red-100 {
+  background-color: color-mix(in srgb, var(--danger) 13%, transparent);
+}
+
+.dark .bg-emerald-50,
+.dark .bg-emerald-100 {
+  background-color: color-mix(in srgb, var(--success) 13%, transparent);
+}
+
+.dark .bg-amber-50,
+.dark .bg-amber-100 {
+  background-color: color-mix(in srgb, var(--warning) 15%, transparent);
+}
+
+.dark .bg-blue-50,
+.dark .bg-violet-50 {
+  background-color: color-mix(in srgb, var(--primary) 14%, transparent);
+}

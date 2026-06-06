@@ -1,0 +1,28 @@
+# --- Secrets / environment ---
+.env
+.env.*
+!.env.example
+
+# --- Python ---
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# --- Node / frontend ---
+frontend/node_modules/
+frontend/dist/
+*.tsbuildinfo
+
+# --- Editors / OS ---
+.DS_Store
+.claude/
+.codex
+
+# --- Celery runtime artifacts ---
+celerybeat-schedule
+celerybeat-schedule.*
+backend/celerybeat-schedule
+
+# --- Internal / business documents (not for public repo) ---
+*.pdf
